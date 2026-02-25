@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch
+torchvision
+torchaudio
+pycuda
+nvidia-ml-py
+gputil
+numpy
+cupy-cuda12x
+py3nvml
